@@ -8,6 +8,9 @@ Forecast North American air quality with high-frequency NASA TEMPO observations,
 
 </div>
 
+## Link to the developed solution
+https://air-sense-nasa-plum.vercel.app/
+
 ## Overview
 
 AirSense is a cloud-ready Next.js application designed for the NASA Space Apps Challenge. It demonstrates how TEMPO’s geostationary observations can be blended with terrestrial monitoring and meteorological feeds to deliver real-time situational awareness, historical context, and proactive guidance when the air becomes unsafe. The platform aims to close the gap between science-grade earth observation data and the decisions people and policymakers need to make every day.
